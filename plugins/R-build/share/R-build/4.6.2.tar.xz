@@ -1,0 +1,2 @@
+require_gcc
+install_package "R-4.6.2.tar.xz" "https://cloud.r-project.org/src/base/R-4/R-4.6.2.tar.xz#558d569edc9eeb96a104347495200c544df5fab3679c1410e4ad358044829644" ldflags_dirs enable_memory_profiling enable_R_shlib with_blas with_lapack standard
